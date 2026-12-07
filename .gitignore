@@ -1,0 +1,10 @@
+# Raw downloaded data: do not commit (licence/size)
+data/raw/*
+!data/raw/.gitkeep
+
+# QGIS temporary files
+*.qgz~
+*.qgs~
+*.aux.xml
+__pycache__/
+.DS_Store
